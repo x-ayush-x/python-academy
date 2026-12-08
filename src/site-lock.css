@@ -1,0 +1,235 @@
+.site-lock {
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: clamp(24px, 5vw, 66px);
+  background: #171915 radial-gradient(ellipse at 24% 60%, #242d20 0%, transparent 49%);
+}
+
+.site-lock-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 680;
+}
+
+.site-lock-brand small {
+  display: block;
+  margin-top: 3px;
+  text-transform: uppercase;
+  font: 600 .66rem/1.4 var(--mono);
+  letter-spacing: .1em;
+}
+
+.site-lock-layout {
+  align-self: center;
+  width: min(100%, 1010px);
+  margin: 0 auto;
+  padding: 48px 0 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: clamp(32px, 7vw, 105px);
+}
+
+.site-lock-intro h1 {
+  margin: 0;
+  font: 400 clamp(3.25rem, 7vw, 6.35rem)/.94 Georgia, serif;
+  letter-spacing: -.072em;
+}
+
+.site-lock-intro h1 em {
+  color: var(--sage);
+  font-weight: inherit;
+}
+
+.site-lock-art {
+  min-height: 168px;
+  position: relative;
+  display: grid;
+  place-items: center start;
+  padding: 20px 0 0 14px;
+  isolation: isolate;
+}
+
+.site-lock-orbit {
+  position: absolute;
+  inset: 7% 8% 0 0;
+  z-index: -1;
+  border: 1px solid #82977434;
+  border-radius: 50%;
+  transform: rotate(-9deg);
+  background: repeating-linear-gradient(90deg, #9eb18b0b 0 1px, transparent 1px 24px);
+}
+
+.site-lock-terminal {
+  width: min(100%, 304px);
+  overflow: hidden;
+  background: #171c15;
+  border: 1px solid #4d5947;
+  box-shadow: 0 16px 36px #0d120c70;
+  border-radius: 11px;
+  transform: rotate(-4deg);
+  font: .88rem/1.4 var(--mono);
+}
+
+.site-lock-terminal > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  background: #2b3428;
+  color: var(--sage);
+  font-size: .72rem;
+}
+
+.site-lock-terminal code,
+.site-lock-terminal p {
+  display: block;
+  margin: 0;
+  padding: 12px 14px;
+}
+
+.site-lock-terminal p {
+  border-top: 1px solid #354131;
+  color: var(--sage);
+}
+
+.site-lock-cursor {
+  display: inline-block;
+  width: .42em;
+  height: .85em;
+  margin-left: .6em;
+  background: #a7be98;
+}
+
+.site-lock-card {
+  padding: clamp(24px, 4vw, 42px);
+  border: 1px solid #3a4535;
+  border-radius: 18px;
+  background: #1e231c;
+  box-shadow: 0 30px 70px #0d120d45;
+}
+
+.site-lock-icon {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 25px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #455440;
+  border-radius: 12px;
+  background: #2c3a29;
+  color: var(--sage);
+}
+
+.site-lock-card h2 {
+  margin-bottom: 8px;
+  font: 400 clamp(1.85rem, 3vw, 2.35rem)/1.1 Georgia, serif;
+  letter-spacing: -.035em;
+}
+
+.site-lock-card > p {
+  margin-bottom: 25px;
+  font-size: .92rem;
+}
+
+.site-lock-card label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: .84rem;
+  font-weight: 650;
+}
+
+.site-lock-input {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  border: 1px solid #4b5846;
+  border-radius: 8px;
+  background: #151912;
+}
+
+.site-lock-input:focus-within {
+  border-color: var(--sage);
+}
+
+.site-lock-input input {
+  flex: 1;
+  align-self: stretch;
+  border: 0;
+  border-radius: 7px 0 0 7px;
+  padding: 9px 12px;
+  background: transparent;
+  color: var(--ink);
+}
+
+.site-lock-input .icon-button {
+  margin: 4px;
+  min-width: 38px;
+  min-height: 38px;
+}
+
+.site-lock-error {
+  margin: 9px 0 0;
+  color: #f2b5a0;
+  font-size: .86rem;
+}
+
+.site-lock-submit {
+  justify-content: space-between;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 17px;
+  padding-inline: 14px;
+  font-size: .9rem;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.topbar-lock {
+  padding-inline: 9px;
+  white-space: nowrap;
+}
+
+@media (max-width: 680px) {
+  .site-lock-layout {
+    max-width: 430px;
+    grid-template-columns: 1fr;
+    padding: 42px 0 24px;
+    gap: 23px;
+  }
+
+  .site-lock-intro h1 {
+    font-size: clamp(2.65rem, 10vw, 4.25rem);
+  }
+
+  .site-lock-art {
+    display: none;
+  }
+
+  .site-lock-icon {
+    margin-bottom: 17px;
+  }
+
+  .topbar-lock > span {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar-actions .search-trigger {
+    min-width: 38px;
+    min-height: 38px;
+    justify-content: center;
+  }
+
+  .topbar-actions .search-trigger > span {
+    display: none;
+  }
+}
